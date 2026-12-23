@@ -6,6 +6,14 @@ The system is built to minimize the risk of transaction ghosting while enabling 
 
 ---
 
+Lapak UI is a student marketplace for Universitas Indonesia. Sellers publish listings, buyers reserve an item for cash-on-delivery pickup, and both can chat from the listing.
+
+![Lapak UI marketplace](https://www.marshaal.cv/img/Lapak%20UI%20-%20Marketplace.webp)
+
+PostgreSQL stores listings and orders. A Redis lock with a time limit protects a reservation while checkout is in progress. Supabase Realtime updates the listing chat, and Telegram sends transaction notifications.
+
+[Reservation flow](diagrams/flowchart-lapakui.png) ? [Chat screenshot](https://www.marshaal.cv/img/Lapak%20UI%20-%20Chat%20%26%20Notification.webp) ? [Case study](https://www.marshaal.cv/works/lapak-ui)
+
 ## Component Architecture
 
 The platform consists of four primary integrated systems:
